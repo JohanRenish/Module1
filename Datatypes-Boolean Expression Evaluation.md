@@ -31,3 +31,5 @@ print("d:", d)
 <img width="1917" height="1020" alt="M1-2" src="https://github.com/user-attachments/assets/f5835c6d-5583-445b-b86b-151b5e3063f0" />
 
 ## Result
+successfully solved
+
