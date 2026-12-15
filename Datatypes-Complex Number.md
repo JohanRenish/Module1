@@ -27,3 +27,5 @@ print(x.imag)
 <img width="1917" height="1022" alt="M1-4" src="https://github.com/user-attachments/assets/34b7727c-7996-4f79-ae76-25e96c2dfadd" />
 
 ## Result
+successfully solved
+
