@@ -16,3 +16,5 @@ print(men_stepped_on_the_moon)
 <img width="1917" height="1025" alt="M1-5" src="https://github.com/user-attachments/assets/08c40b2d-702c-48cf-bef9-100fb78e065b" />
 
 ## Result
+successfully solved
+
