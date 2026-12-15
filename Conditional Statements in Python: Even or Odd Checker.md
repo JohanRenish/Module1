@@ -25,3 +25,5 @@ else:
 <img width="1917" height="1020" alt="M1-1" src="https://github.com/user-attachments/assets/192957a5-015e-45ca-91f5-fc47f8ef2882" />
 
 ## Result
+successfully solved
+
